@@ -1,2 +1,6 @@
-# Paw-Paradise
-Este desarrollo web, contiene el html, css y js de una tienda online de venta de productos para perros.
+# Tienda online - Paw-Paradise
+## Natalia Salazar Verduzco
+
+Este proyecto es una tienda online de productos para perros.
+
+El desarrollo puede ser utilizado siempre y cuando se cite al autor.
