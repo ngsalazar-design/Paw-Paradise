@@ -169,8 +169,42 @@
       </article>
       
       </section>
+<!-- ======================= SECCIÓN PARA SELECCIONAR LOS PRODUCTOS ===========================-->
+<div class="category-bar" role="tablist" aria-label="Categorías de productos">
+        <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
+          <i class="fa-solid fa-utensils" aria-hidden="true"></i> Todos
+        </button>
+
+        <button class="category-pill" type="button" data-category="juguetes" role="tab" aria-selected="false">
+          <i class="fa-solid fa-toy" aria-hidden="true"></i> Juguetes
+        </button>
+
+        <button class="category-pill" type="button" data-category="ropa" role="tab" aria-selected="false">
+          <i class="fa-solid fa-hotdog" aria-hidden="true"></i> Ropa
+        </button>
+
+        <button class="category-pill" type="button" data-category="extras" role="tab" aria-selected="false">
+          <i class="fa-solid fa-bowl-food" aria-hidden="true"></i> Comidas &amp; Extras
+        </button>
+      </div>
 
 
+<!-- ======================= SECCIÓN PARA EL CARRITO DE COMPRAS ===========================-->
+
+<!-- ======================= SECCIÓN PARA LAS PROMOCIONES, OFERTAS O NOTICIAS ===========================-->
+<section id="contacto" class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>Promociones del mes</h2>
+          <p>LLevate un 50% de descuento en tu próxima compra</p>
+        </div>
+        <form id="subscribeForm" class="subscribe-form" novalidate>
+          <input id="email" type="email" placeholder="Tu correo electrónico" required />
+          <button class="btn-promo" type="submit">Pedir tu descuento</button>
+        </form>
+        <div id="formMessage" class="form-message"></div>
+      </div>
+    </section>
 </main>
 
 <!-- ======================= SECCIÓN FOOTER ===========================-->
