@@ -48,12 +48,23 @@
       <a class="main-nav__link" href="#contacto">Contacto</a>
     </nav>
 
+<!-- icono carrito de compras -->
+
+<div class="header-carry">
+
+<button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__label">Carrito</span>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+        </button>
+
 
     <!-- MODAL para pantallas pequeñas -->
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
       <span class="menu-toggle__line"></span>
       <span class="menu-toggle__line"></span>
     </button>
+    </div>
     </div>
   </header>
 
@@ -191,6 +202,8 @@
 
 <!-- ======================= SECCIÓN PARA EL CARRITO DE COMPRAS ===========================-->
 
+<div class="paw-paradise-grid" id="xxx-grid"></div> 
+
 <!-- ======================= SECCIÓN PARA LAS PROMOCIONES, OFERTAS O NOTICIAS ===========================-->
 <section id="contacto" class="newsletter">
       <div class="container newsletter-inner">
@@ -206,6 +219,38 @@
       </div>
     </section>
 </main>
+
+<!--Importante: carro de compras-->
+
+<div class="cart-paw-paradise" id="cart-paw-paradise" hidden></div>
+
+
+  <!-- Panel lateral (drawer) del carrito de compras -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-paw-paradise-header">
+      <h3>Tu Pedido</h3>
+      <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+
+    <div class="cart-paw-paradise-body" id="cart-items">
+      <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
+    </div>
+
+
+    <div class="cart-paw-paradise-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0 MXN</strong>
+      </div>
+      <div class="cart-footer-actions">
+        <button class="btn-secondary" id="cart-clear" type="button">Vaciar</button>
+        <button class="btn-primary" id="cart-checkout" type="button">Finalizar pedido</button>
+      </div>
+    </div>
+  </aside>
 
 <!-- ======================= SECCIÓN FOOTER ===========================-->
 <footer class="footer-paw-paradise"></footer>

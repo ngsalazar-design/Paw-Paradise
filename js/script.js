@@ -187,3 +187,64 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+// Productos para perro paw-paradise //
+
+const productospawparadise = [
+    {
+      id: 1,
+      nombre: "Juguete",
+      categoria: "juguetes",
+      image: "img/juguete.jpeg",
+      etiqueta: "Juguetes",
+      descripcion: "Juguete de calidad para tu perro.",
+      precio: 99
+    },
+    {
+      id: 2,
+      nombre: "Pelotas",
+      categoria: "juguetes",
+      image: "img/pelotas.jpeg",
+      etiqueta: "Juguetes",
+      descripcion: "Pelotas de goma resistentes para jugar con tu perro.",
+      precio: 120
+    },
+    {
+      id: 3,
+      nombre: "Sueter",
+      categoria: "ropa",
+      image: "img/sueter.jpeg",
+      etiqueta: "Ropa",
+      descripcion: "Suéter de lana para mantener a tu perro abrigado en invierno.",
+      precio: 130
+    },
+    {
+      id: 4,
+      nombre: "Perchera",
+      categoria: "ropa",
+      image: "img/perchera.jpeg",
+      etiqueta: "Perchera",
+      descripcion: "Perchera de cuero para mantener a tu perro a salvo.",
+      precio: 200
+    },
+    {
+      id: 5,
+      nombre: "Premios",
+      categoria: "comidas & extras",
+      image: "img/premios.jpeg",
+      etiqueta: "Premios",
+      descripcion: "Premios de carne deshidratada para recompensar a tu perro.",
+      precio: 85
+    },
+    {
+      id: 6,
+      nombre: "Croquetas",
+      categoria: "comida & extras",
+      image: "img/croquetas.jpeg",
+      etiqueta: "Croquetas",
+      descripcion: "Croquetas de alta calidad para una alimentación balanceada.",
+      precio: 300
+    },
+    
+
+  ];
