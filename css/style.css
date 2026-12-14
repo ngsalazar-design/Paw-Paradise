@@ -833,3 +833,46 @@ body {
   .footer-col h4 {
     margin-bottom:0.3rem;
   }
+
+.paw-paradise-grid {
+  width: min(1100px, calc(100% - 2rem));
+  margin: 0 auto 4rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.product-card { 
+    border: 1px solid #ddd; 
+    border-radius: 16px; 
+    overflow: hidden; 
+    background: #fff; 
+}
+.product-card__img {
+    display: block; 
+    width: 100%; 
+    height: 220px; 
+    object-fit: cover; 
+}
+.product-card__body { 
+    padding: 14px; 
+}
+.product-card__footer { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    margin-top: 10px;
+ }
+.btn-add-cart { 
+    padding: 8px 14px; 
+    border: 0; 
+    border-radius: 999px; 
+    background: var(--azul); 
+    color: var(--blanco); 
+    cursor: pointer;
+ }
+.cart-item__thumb { 
+    width: 54px; 
+    height: 54px;
+     object-fit: cover; 
+    }
